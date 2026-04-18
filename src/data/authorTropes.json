@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "defaults": {
+    "tropes": ["Enemies to Lovers"],
+    "sampleText": "Chapter One\n\nShe should have walked away when she saw him leaning against the library steps, sleeves rolled, smile sharpened for battle.\n\nInstead, she crossed the courtyard with rain gathering in her hair and anger gathering in her chest. The entire town thought his family owned the place. They certainly acted like it.\n\n\"You’re late,\" he said.\n\n\"You don’t get to tell me what I am.\"\n\nThe storm finally broke, warm and sudden, and people scattered beneath awnings. He did not move. Neither did she.\n\nHe held out a folder. \"Sign this and the committee vote goes through tonight.\"\n\n\"No.\"\n\n\"You didn’t even read it.\"\n\n\"Because I know what it is. A pretty sentence wrapped around a bad deal.\"\n\nHis jaw flexed. For a moment she saw it—something unguarded, tired, almost human.\n\n\"You always think I’m the villain,\" he said softly.\n\n\"You always show up like one.\"\n\nThunder rolled above them, long and low. He stepped closer, close enough that she could feel the heat of him through the rain-cooled air.\n\n\"Tell me you don’t want this,\" he said.\n\nShe smiled like a warning and a promise at once.\n\n\"I want to win,\" she said.\n\nBut as she took the folder from his hand, their fingers brushed—and victory suddenly felt a lot like danger.",
+    "answer": "Enemies to Lovers",
+    "links": {
+      "amazon": "",
+      "apple": "",
+      "bn": ""
+    }
+  },
+  "authors": [
+    { "name": "Laura Abbot[1]" },
+    { "name": "Hailey Abbott" },
+    { "name": "Shana Abé[2]" },
+    { "name": "Maria Dolores Acevedo[3]" },
+    { "name": "Cherry Adair[4]" },
+    { "name": "Jennie Adams" },
+    { "name": "Lara Adrian" },
+    { "name": "Cecelia Ahern" },
+    { "name": "Michele Albert" },
+    { "name": "Rochelle Alers[5]" },
+    { "name": "Kate Alexander" },
+    { "name": "Trisha Alexander" },
+    { "name": "Victoria Alexander[6]" },
+    { "name": "Jo Ann Algermissen" },
+    { "name": "Barbara Allen" },
+    { "name": "Charlotte Vale Allen" },
+    { "name": "Harper Allen[7]" },
+    { "name": "Joan M. Allen" },
+    { "name": "Heather Allison" },
+    { "name": "Elizabeth Amber" },
+    { "name": "Jessica Andersen[6]" },
+    { "name": "Susan Andersen[8]" },
+    { "name": "Caroline Anderson" },
+    { "name": "Catherine Anderson[9]" },
+    { "name": "Barbara Andrews" },
+    { "name": "Lucilla Andrews" },
+    { "name": "Laura Anthony (pen name of Lori Wilde)" },
+    { "name": "Jane Arbor" },
+    { "name": "Catherine Archer" },
+    { "name": "Jennifer Archer" },
+    { "name": "Catherine Archibald" },
+    { "name": "Lindsay Armstrong" },
+    { "name": "Tilly Armstrong" },
+    { "name": "Judith Arnold[4]" },
+    { "name": "Jane Ashford" },
+    { "name": "Dawn Atkins[4]" },
+    { "name": "Kathryn Atwood" },
+    {
+      "name": "Jane Austen",
+      "tropes": ["Slow Burn", "Class Difference", "Enemies to Lovers"],
+      "answer": "Slow Burn",
+      "sampleText": "Chapter One\n\nIt was a truth she would never confess aloud: she had judged him too quickly.\n\nWhen he entered the room, conversation thinned the way candlelight thins at dawn—slowly, unwillingly. He bowed with impeccable manners and looked at her with that same unreadable reserve she had mistaken for pride.\n\n\"Miss Bennet,\" he said.\n\n\"Mr. Darcy.\"\n\nTheir names were courtesies, not invitations. Yet later, when the musicians had packed away their bows and the drawing room surrendered to evening, she found him standing at the window as if he belonged equally to the house and to the dark beyond it.\n\n\"You dislike me still,\" he said, not turning.\n\n\"I dislike your certainty,\" she replied.\n\nAt that, he smiled—small, rueful, startlingly sincere.\n\n\"Then we have that in common. I dislike my certainty as well.\"\n\nIt would have been easier had he stayed arrogant, unkind, simple. But he did not. He asked after her sister with gentleness. He listened when she spoke. He apologized, awkwardly but earnestly, for old injuries no one had expected him even to remember.\n\nAnd against all her principles, all her practiced wit, she felt the first impossible shift of ground beneath her feet.\n\nSome loves arrive like lightning.\n\nThis one arrived like sunrise: undeniable only after it had already begun.",
+      "links": {
+        "amazon": "",
+        "apple": "",
+        "bn": ""
+      }
+    },
+    { "name": "Anne Avery" },
+    { "name": "Jessica Ayre" },
+    { "name": "Jacqueline Baird" },
+    { "name": "Anne Baker" },
+    { "name": "Faith Baldwin" },
+    { "name": "Kathleen Baldwin" },
+    { "name": "Donna Ball" },
+    { "name": "Mary Balogh[10]" },
+    { "name": "Leanne Banks[11]" },
+    { "name": "Maya Banks" },
+    { "name": "Michele Bardsley" },
+    { "name": "Jill Barnett[12]" },
+    { "name": "Barbara Taylor Bradford[2]" },
+    { "name": "Suzanne Brockmann[14]" },
+    { "name": "Emily Brontë" },
+    { "name": "Charlotte Brontë" },
+    { "name": "Anne Brontë" },
+    { "name": "Sandra Brown[16]" },
+    { "name": "Meg Cabot" },
+    { "name": "Candace Camp" },
+    { "name": "Liz Carlyle[14]" },
+    { "name": "Barbara Cartland" },
+    { "name": "Jayne Castle[7]" },
+    { "name": "Loretta Chase[14]" },
+    { "name": "Jennifer Crusie[14]" },
+    { "name": "Sylvia Day" },
+    { "name": "Barbara Delinsky[2]" },
+    { "name": "Jude Deveraux[21]" },
+    { "name": "Christina Dodd[14]" },
+    { "name": "Daphne du Maurier" },
+    { "name": "Suzanne Enoch[7]" },
+    { "name": "Christine Feehan[5]" },
+    { "name": "Julie Garwood[14]" },
+    { "name": "Diana Gabaldon[14]" },
+    { "name": "Heather Graham[16]" },
+    { "name": "Lynne Graham[6]" },
+    { "name": "Alexis Hall" },
+    { "name": "Helen Hoang" },
+    { "name": "Linda Howard[16]" },
+    { "name": "Elizabeth Hoyt" },
+    { "name": "E.L. James" },
+    { "name": "Eloisa James[27]" },
+    { "name": "Sabrina Jeffries[7]" },
+    { "name": "Julie James" },
+    { "name": "Lisa Kleypas[14]" },
+    { "name": "Julia Quinn[14]" },
+    { "name": "Nora Roberts[14]" },
+    { "name": "Lisa Jackson" },
+    { "name": "Susan Elizabeth Phillips[14][16]" },
+    {
+      "name": "Nora Roberts",
+      "books": [
+        {
+          "title": "The Witness",
+          "tropes": ["Protective Hero", "Small Town", "Slow Burn"],
+          "answer": "Slow Burn",
+          "sampleText": "Chapter One\n\nBy the time she reached the town limits, she had changed her name twice and memorized every back road sign for twenty miles.\n\nThe diner lights were still on. So was the sheriff, leaning against his cruiser like he had all the time in the world.\n\n\"You look lost,\" he said.\n\nShe looked him in the eye and lied. \"I’m exactly where I meant to be.\"\n\nIt was the first true thing she’d said all day."
+        },
+        {
+          "title": "Vision in White",
+          "tropes": ["Friends to Lovers", "Workplace Romance", "Emotional Healing"],
+          "answer": "Friends to Lovers",
+          "sampleText": "Chapter One\n\nShe had photographed a hundred brides and never once imagined she’d be one of them.\n\nThen he touched her elbow to steady a falling bouquet, and suddenly every frame in her mind shifted focus.\n\n\"You okay?\" he asked.\n\nNot even close, she thought. \"Perfect,\" she said."
+        }
+      ]
+    },
+    { "name": "Colleen Hoover" },
+    {
+      "name": "Emily Henry",
+      "books": [
+        {
+          "title": "Book Lovers",
+          "tropes": ["Rivals to Lovers", "Small Town", "Workplace Romance"],
+          "answer": "Rivals to Lovers",
+          "sampleText": "Chapter One\n\nHe had the audacity to edit my sentence in front of me.\n\nIn pen.\n\nOn my own manuscript.\n\n\"That verb is doing too much,\" he said.\n\nI smiled the way people do before a literary homicide."
+        },
+        {
+          "title": "Beach Read",
+          "tropes": ["Writer Rivalry", "Forced Proximity", "Slow Burn"],
+          "answer": "Forced Proximity",
+          "sampleText": "Chapter One\n\nI rented a lake house for solitude and found him next door—shirtless, smug, and pretending not to notice me pretending not to notice him.\n\n\"Didn’t peg you as a beach person,\" he called.\n\n\"This is a lake,\" I said.\n\n\"Exactly.\""
+        }
+      ]
+    },
+    {
+      "name": "Julia Quinn",
+      "books": [
+        {
+          "title": "The Duke and I",
+          "tropes": ["Fake Dating", "Marriage of Convenience", "Slow Burn"],
+          "answer": "Fake Dating",
+          "sampleText": "Chapter One\n\nIt was the sort of proposal that should have been refused on principle and laughed at in private.\n\n\"Pretend to court me,\" he said.\n\n\"For how long?\"\n\n\"Until London grows bored.\"\n\nShe almost said no.\n\nAlmost."
+        }
+      ]
+    },
+    {
+      "name": "Sarah J. Maas",
+      "books": [
+        {
+          "title": "A Court of Mist and Fury",
+          "tropes": ["Fated Mates", "Found Family", "Enemies to Lovers"],
+          "answer": "Fated Mates",
+          "sampleText": "Chapter One\n\nPower sang in the room like a drawn bowstring.\n\nHe watched from the doorway, patient as winter.\n\n\"You can run,\" he said quietly, \"but the thread between us won’t break.\"\n\nShe hated him for being right.\n\nShe hated herself for wanting him to be."
+        }
+      ]
+    },
+    {
+      "name": "Lisa Kleypas",
+      "books": [
+        {
+          "title": "Devil in Winter",
+          "tropes": ["Marriage of Convenience", "Rake Falls First", "Historical Romance"],
+          "answer": "Marriage of Convenience",
+          "sampleText": "Chapter One\n\nBy midnight she had made an impossible decision and knocked on the one door that could ruin her forever.\n\nHe opened it in shirtsleeves and sin.\n\n\"Do you always call on gentlemen this late?\"\n\n\"You’re not a gentleman,\" she said. \"Which is why I came.\""
+        }
+      ]
+    },
+    {
+      "name": "Ali Hazelwood",
+      "books": [
+        {
+          "title": "The Love Hypothesis",
+          "tropes": ["Fake Dating", "STEM Romance", "Grumpy/Sunshine"],
+          "answer": "Fake Dating",
+          "sampleText": "Chapter One\n\nKissing him was supposed to be tactical.\n\nEfficient. Brief. Unemotional.\n\nInstead, her brain forgot its own operating system.\n\nWhen she pulled back, he stared at her like he was solving an equation with too many unknowns.\n\n\"Again,\" he said."
+        }
+      ]
+    },
+    { "name": "Abby Jimenez" },
+    {
+      "name": "Tessa Bailey",
+      "books": [
+        {
+          "title": "It Happened One Summer",
+          "tropes": ["Opposites Attract", "Small Town", "Fish Out of Water"],
+          "answer": "Opposites Attract",
+          "sampleText": "Chapter One\n\nShe stepped off the ferry in designer heels and city attitude.\n\nHe looked at her boots, then at the storm clouds rolling in.\n\n\"You won’t last a week here,\" he said.\n\nShe smiled. \"Watch me.\""
+        }
+      ]
+    },
+    {
+      "name": "Rebecca Yarros",
+      "books": [
+        {
+          "title": "Fourth Wing",
+          "tropes": ["Academy Romance", "Enemies to Lovers", "Dangerous Protector"],
+          "answer": "Enemies to Lovers",
+          "sampleText": "Chapter One\n\nThe parapet narrowed in the wind, stone slick beneath her boots.\n\nHe waited on the far side, all sharp smile and sharper power.\n\n\"You’re going to fall,\" he called.\n\n\"Not before I beat you,\" she shouted back."
+        }
+      ]
+    },
+    {
+      "name": "Christina Lauren",
+      "books": [
+        {
+          "title": "The Unhoneymooners",
+          "tropes": ["Enemies to Lovers", "Forced Proximity", "Fake Relationship"],
+          "answer": "Forced Proximity",
+          "sampleText": "Chapter One\n\nThe honeymoon suite was booked for two.\n\nUnfortunately, the only two people still standing were me and my nemesis.\n\n\"We can be adults,\" he said.\n\n\"You first,\" I replied, grabbing the side of the bed nearest the door."
+        }
+      ]
+    },
+    { "name": "Lucy Score" },
+    { "name": "Jasmine Guillory" },
+    { "name": "Talia Hibbert" },
+    { "name": "Kennedy Ryan" },
+    { "name": "Sarah Adams" },
+    { "name": "Carley Fortune" },
+    { "name": "Mariana Zapata" },
+    { "name": "Ana Huang" },
+    { "name": "Lauren Asher" },
+    { "name": "Elle Kennedy" },
+    { "name": "Helen Hoang" },
+    { "name": "Taylor Jenkins Reid" },
+    { "name": "Beverly Jenkins" },
+    { "name": "Georgette Heyer" },
+    { "name": "Jane Austen" },
+    { "name": "Diana Gabaldon" },
+    { "name": "Eloisa James" },
+    { "name": "Sarah MacLean" },
+    { "name": "Tessa Dare" },
+    { "name": "Julie Garwood" },
+    { "name": "Mary Balogh" },
+    { "name": "Loretta Chase" },
+    { "name": "Courtney Milan" },
+    { "name": "Alyssa Cole" },
+    { "name": "JR Ward" },
+    { "name": "Nalini Singh" },
+    { "name": "Ilona Andrews" },
+    { "name": "Katee Robert" },
+    { "name": "Kresley Cole" },
+    { "name": "Sherrilyn Kenyon" },
+    { "name": "Jennifer L. Armentrout" },
+    { "name": "Danielle Steel" },
+    { "name": "Barbara Cartland" },
+    { "name": "Nicholas Sparks" },
+    { "name": "Judith McNaught" },
+    { "name": "Robyn Carr" },
+    { "name": "Debbie Macomber" },
+    { "name": "Susan Elizabeth Phillips" },
+    { "name": "Jude Deveraux" },
+    {
+      "name": "J. R. Ward[4] (also known as Jessica Bird)",
+      "tropes": ["Fated Mates", "Found Family", "Touch Her and You Die"],
+      "answer": "Fated Mates",
+      "sampleText": "Chapter One\n\nThe city slept badly.\n\nDown in the tunnels beneath old brick and newer sins, he walked alone with blood drying on his knuckles and prophecy whispering in his bones. The fight had ended hours ago, but violence had a way of staying in the body, humming under the skin like a second pulse.\n\nThen she turned the corner.\n\nNo warning. No trumpet from heaven. Just one woman in a worn leather jacket carrying grocery bags and looking at him like she could see every lie he had ever told himself.\n\nThe world narrowed.\n\nThe bond hit him like a brand—hot, inevitable, and utterly unfair.\n\nShe froze. \"Why are you staring at me?\"\n\nBecause his chest had become a war drum. Because every instinct he trusted had just been rewritten. Because she smelled like winter air and danger and home.\n\n\"You should go,\" he said.\n\n\"That’s not really your decision,\" she shot back.\n\nHe almost laughed. Fierce. Brave. Reckless enough to argue with a monster in a dark tunnel.\n\nFootsteps echoed behind him—wrong footsteps, hungry footsteps. He stepped in front of her without thinking.\n\n\"Stay behind me,\" he ordered.\n\n\"Excuse me?\"\n\n\"For once in your life, do exactly as I say.\"\n\nThe shadows moved. Steel flashed. He bared his teeth and raised his blade.\n\nHe had survived wars and monsters.\n\nHe was not prepared to survive her.\n\n\"You’re mine,\" he said when the last echo died, voice rough as prayer.\n\nAnd the terrifying part was how much she wanted that to be true.",
+      "links": {
+        "amazon": "",
+        "apple": "",
+        "bn": ""
+      }
+    }
+  ]
+}
+

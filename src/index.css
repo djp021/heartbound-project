@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-[#F2F7F9] text-[#2B91AD] antialiased;
+  }
+}
+
+@layer components {
+
+  /* Light-theme harmonization for legacy panels */
+  .legacy-light .text-white {
+    color: #111827;
+  }
+
+  .legacy-light .text-slate-200,
+  .legacy-light .text-slate-300,
+  .legacy-light .text-slate-400,
+  .legacy-light .text-slate-500 {
+    color: #374151;
+  }
+
+  .legacy-light.bg-slate-950 {
+    background-color: #F2F7F9;
+  }
+
+  .legacy-light .bg-slate-950\/70 {
+    background-color: rgba(255, 255, 255, 0.7);
+  }
+
+  .legacy-light .bg-slate-950,
+  .legacy-light .bg-slate-950\/30,
+  .legacy-light .bg-slate-950\/40,
+  .legacy-light .bg-slate-950\/60,
+  .legacy-light .bg-white\/5,
+  .legacy-light .bg-white\/10 {
+    background-color: #ffffff;
+  }
+
+  .legacy-light .border-white\/10,
+  .legacy-light .border-white\/15 {
+    border-color: rgba(43, 145, 173, 0.14);
+  }
+
+  .legacy-light .from-white\/10,
+  .legacy-light .to-slate-950\/40,
+  .legacy-light .to-white\/5,
+  .legacy-light .from-pink-400,
+  .legacy-light .to-indigo-400 {
+    --tw-gradient-from: #F2F7F9 var(--tw-gradient-from-position);
+    --tw-gradient-to: #f3f4f6 var(--tw-gradient-to-position);
+    --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+  }
+
+  .legacy-light .shadow-pink-500\/10,
+  .legacy-light .shadow-pink-400\/10,
+  .legacy-light .shadow-cyan-500\/20 {
+    --tw-shadow-color: rgba(43, 145, 173, 0.08);
+    --tw-shadow: var(--tw-shadow-colored);
+  }
+}
